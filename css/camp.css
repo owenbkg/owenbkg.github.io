@@ -60,22 +60,17 @@ header { padding-bottom: 2.5rem; }
 }
 .button:hover, .button:focus { background: #163d24; }
 
-/* Camp formats */
-.formats {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem;
+/* Pricing */
+.rate {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin: 0.5rem 0 1rem;
 }
-.format {
-  flex: 1 1 15rem;
-  padding: 1rem 1.25rem;
-  border: 1px solid var(--line);
-  border-radius: 4px;
-}
-.format h3 { margin-top: 0; }
-.format p { margin: 0.4rem 0; }
-.length { font-weight: 600; color: var(--accent); }
-.price { color: var(--muted); }
+.prices th { width: auto; color: var(--muted); font-weight: 600; }
+.prices td:nth-child(2), .prices td:nth-child(3),
+.prices th:nth-child(2), .prices th:nth-child(3) { text-align: right; }
+.prices td:last-child, .prices th:last-child { padding-right: 0; }
 
 /* Day-by-day outline */
 .days { margin: 1rem 0; }
