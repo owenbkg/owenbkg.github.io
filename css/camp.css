@@ -1,0 +1,130 @@
+/* Minimal, static styles for the chess camp page. No transitions or animations. */
+
+:root {
+  --text: #222;
+  --muted: #555;
+  --accent: #1f5130;
+  --line: #ddd;
+  --tint: #f5f7f5;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0 auto;
+  max-width: 42rem;
+  padding: 3rem 1.25rem 2rem;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--text);
+  background: #fff;
+}
+
+h1, h2, h3 { line-height: 1.25; color: #111; }
+h1 { font-size: 2.1rem; margin: 0.25rem 0 1rem; }
+h2 { font-size: 1.4rem; margin: 0 0 0.75rem; }
+h3 { font-size: 1.05rem; margin: 1.25rem 0 0.25rem; }
+
+a { color: var(--accent); }
+
+section {
+  padding: 2.25rem 0;
+  border-top: 1px solid var(--line);
+}
+
+ul, ol { padding-left: 1.25rem; }
+li { margin-bottom: 0.4rem; }
+
+/* Header */
+header { padding-bottom: 2.5rem; }
+.eyebrow {
+  margin: 0;
+  font-size: 0.9rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.lead { font-size: 1.15rem; margin: 0 0 0.5rem; }
+.facts { color: var(--muted); margin: 0 0 1.5rem; }
+.next { color: var(--muted); font-size: 0.95rem; margin-left: 0.75rem; white-space: nowrap; }
+
+.button {
+  display: inline-block;
+  padding: 0.65rem 1.4rem;
+  background: var(--accent);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 4px;
+}
+.button:hover, .button:focus { background: #163d24; }
+
+/* Camp formats */
+.formats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.format {
+  flex: 1 1 15rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+}
+.format h3 { margin-top: 0; }
+.format p { margin: 0.4rem 0; }
+.length { font-weight: 600; color: var(--accent); }
+.price { color: var(--muted); }
+
+/* Day-by-day outline */
+.days { margin: 1rem 0; }
+.days dt {
+  font-weight: 600;
+  color: var(--accent);
+  margin-top: 1rem;
+}
+.days dd { margin: 0.15rem 0 0; }
+
+.note { color: var(--muted); font-size: 0.95rem; }
+
+/* Dates table */
+.details { border-collapse: collapse; width: 100%; }
+.details th, .details td {
+  text-align: left;
+  vertical-align: top;
+  padding: 0.6rem 0.75rem 0.6rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.details th { width: 6rem; font-weight: 600; }
+
+/* About */
+.about img {
+  float: right;
+  margin: 0 0 1rem 1.25rem;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.about ul { clear: none; }
+
+/* Sign up */
+.signup {
+  background: var(--tint);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 2rem 1.5rem;
+  margin-top: 1rem;
+}
+
+footer {
+  margin-top: 2rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  body { padding-top: 2rem; }
+  h1 { font-size: 1.75rem; }
+  .next { display: block; margin: 0.75rem 0 0; }
+}
