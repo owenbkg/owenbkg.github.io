@@ -47,7 +47,14 @@ header { padding-bottom: 2.5rem; }
 }
 .lead { font-size: 1.15rem; margin: 0 0 0.5rem; }
 .facts { color: var(--muted); margin: 0 0 1.5rem; }
-.next { color: var(--muted); font-size: 0.95rem; margin-left: 0.75rem; white-space: nowrap; }
+.dates {
+  margin: 0 0 1.5rem;
+  padding: 1rem 1.25rem;
+  border-left: 3px solid var(--accent);
+  background: var(--tint);
+}
+.dates p { margin: 0.25rem 0; }
+.dates strong { font-size: 1.1rem; color: var(--accent); }
 
 .button {
   display: inline-block;
@@ -124,5 +131,4 @@ footer {
 @media (max-width: 480px) {
   body { padding-top: 2rem; }
   h1 { font-size: 1.75rem; }
-  .next { display: block; margin: 0.75rem 0 0; }
 }
