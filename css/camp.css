@@ -66,6 +66,7 @@ header { padding-bottom: 2.5rem; }
   border-radius: 4px;
 }
 .button:hover, .button:focus { background: #163d24; }
+.trial { color: var(--muted); margin-left: 0.75rem; }
 
 /* Pricing */
 .prices th { width: auto; color: var(--muted); font-weight: 600; }
@@ -131,6 +132,7 @@ footer {
 }
 
 @media (max-width: 480px) {
+  .trial { display: block; margin: 0.75rem 0 0; }
   body { padding-top: 2rem; }
   h1 { font-size: 1.75rem; }
 }
