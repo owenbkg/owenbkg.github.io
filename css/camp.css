@@ -72,6 +72,8 @@ header { padding-bottom: 2.5rem; }
 .prices td:not(:first-child), .prices th:not(:first-child) { text-align: right; white-space: nowrap; }
 .prices td:last-child, .prices th:last-child { padding-right: 0; }
 .prices .sub { color: var(--muted); font-size: 0.85rem; }
+.approx { color: var(--muted); font-weight: normal; font-size: 0.85rem; }
+td .approx { display: block; }
 
 /* Day-by-day outline */
 .days { margin: 1rem 0; }
